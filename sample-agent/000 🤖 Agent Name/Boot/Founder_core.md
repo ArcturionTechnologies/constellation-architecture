@@ -1,0 +1,1 @@
+../../00 🛡 Governance/Example references/Founder_core.md
