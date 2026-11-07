@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#080809"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sample agent · Constellation architecture</title><link rel="stylesheet" href="style.css"></head><body><header><div class="brand"><span class="mark">A</span><div><strong>Constellation architecture</strong><small>Documentation</small></div></div></header><div class="layout"><aside><div class="side-title">EXPLORE</div><nav aria-label="Documentation"><a href="index.html">Overview</a><a href="system-map.html">System map</a><a href="atlas.html">ATLAS</a><a href="brain.html">Brain</a><a href="boot.html">Boot</a><a class="active" aria-current="page" href="sample-agent.html">Sample agent</a><a href="contributing.html">Contributing</a></nav></aside><main><article class="markdown-body"><h1 id="aster-an-arcturion-orchestration-workspace">Aster: an Arcturion orchestration workspace</h1>
+<p><strong>Open the folder and you should be able to understand the agent’s job. Open its boot manifest and the agent should be able to find its bearings.</strong></p>
+<p>Aster is a fictional coordinator for a constellation of specialists. Its workspace has a place for deciding direction, handing work to the right agent, checking the health of the constellation, maintaining the brand, and keeping the wider system coherent. Those responsibilities give the folders their names.</p>
+<p>This example is a structural adaptation of <strong>ARCTURUS’s current working layout</strong>, inspected at the directory level. It includes the operating pages and domain organization that make that workspace recognizable. The identity and document text are newly written examples. Real projects, personal material, memory records, logs, configuration, editor data and legacy backups stay private.</p>
+<h2 id="the-complete-public-workspace">🗺️ The complete public workspace</h2>
+<p>Every folder is expanded below, together with every substantive file and all four relative symbolic links. Only the small <code>.gitkeep</code> placeholders used to retain empty folders are hidden from the display. An arrow means “another route to this source.”</p>
+<pre><code class="language-text">sample-agent/
+├── 00 🛡 Governance/
+│   ├── Example references/
+│   │   ├── Arcturion Code.md
+│   │   └── Founder_core.md
+│   ├── Laws/
+│   └── Rules/
+├── 000 🤖 Aster/
+│   ├── Boot/
+│   │   ├── context/
+│   │   ├── 🏠 home.md
+│   │   ├── Arcturion Code.md → ../../00 🛡 Governance/Example references/Arcturion Code.md
+│   │   ├── Duties.md
+│   │   ├── Founder_core.md → ../../00 🛡 Governance/Example references/Founder_core.md
+│   │   ├── Founder.md
+│   │   ├── Interagent Context.md
+│   │   ├── Map.md
+│   │   ├── Objectives.md
+│   │   ├── operating_intelligence.md
+│   │   ├── Queue.md
+│   │   ├── soul.md
+│   │   └── voice.md
+│   ├── dashboard/
+│   ├── Heartbeats &amp; Automations/
+│   ├── Identity/
+│   ├── Inbox/
+│   │   └── README.md
+│   ├── Knowledge/
+│   │   ├── Foundations/
+│   │   ├── Founder/
+│   │   ├── Lessons/
+│   │   ├── Methods/
+│   │   ├── Patterns/
+│   │   ├── Sources/
+│   │   ├── Standards/
+│   │   ├── CONTEXT_HOME_MAP.md
+│   │   └── LINK_MANIFEST.md
+│   ├── Memory/
+│   │   ├── Decisions/
+│   │   ├── People/
+│   │   ├── Pointers/
+│   │   ├── Preferences/
+│   │   └── Sessions/
+│   ├── Photo/
+│   ├── Skills/
+│   │   └── README.md
+│   ├── Tools/
+│   │   └── README.md
+│   └── 09_Linked_Surfaces → ../09_Linked_Surfaces
+├── 01 🖥️ Jurisdiction Overview/
+├── 02 🎯 Strategy &amp; North Star/
+│   ├── Backlog/
+│   ├── Projects/
+│   │   ├── Active/
+│   │   ├── Completed/
+│   │   └── Superseded/
+│   ├── Reference/
+│   ├── Runbooks/
+│   └── Systems/
+├── 03 🕸️ Orchestration &amp; Dispatch/
+│   ├── Backlog/
+│   ├── Projects/
+│   │   ├── Active/
+│   │   ├── Completed/
+│   │   └── Superseded/
+│   ├── Reference/
+│   ├── Runbooks/
+│   ├── Systems/
+│   └── Tools/
+├── 04 ⭐ Constellation Health/
+│   ├── Backlog/
+│   ├── Projects/
+│   │   ├── Active/
+│   │   ├── Completed/
+│   │   └── Superseded/
+│   ├── Reference/
+│   ├── Runbooks/
+│   └── Systems/
+├── 05 🛰️ Arcturion Group &amp; Brand/
+│   ├── Backlog/
+│   ├── Projects/
+│   │   ├── Active/
+│   │   ├── Completed/
+│   │   └── Superseded/
+│   ├── Reference/
+│   ├── Runbooks/
+│   └── Systems/
+├── 06 🧬 Prong Coherence/
+│   ├── Backlog/
+│   ├── Projects/
+│   │   ├── Active/
+│   │   ├── Completed/
+│   │   └── Superseded/
+│   ├── Reference/
+│   ├── Runbooks/
+│   └── Systems/
+├── 07 🚀 Growth &amp; Revenue/
+│   ├── Backlog/
+│   ├── Projects/
+│   │   ├── Active/
+│   │   ├── Completed/
+│   │   └── Superseded/
+│   ├── Reference/
+│   ├── Runbooks/
+│   └── Systems/
+├── 09_Linked_Surfaces/
+├── 77 🛠 Back Office/
+│   ├── _templates/
+│   ├── prompts/
+│   └── scripts/
+├── 88 📦 Deliverables/
+│   ├── Automation-Outputs/
+│   ├── Logs/
+│   ├── Outbox/
+│   ├── Scripts/
+│   └── State/
+├── 99 🗄️ Archive/
+│   ├── Safe_to_delete/
+│   └── Sunsetting/
+├── tools/
+│   ├── render_entrypoints.py
+│   └── test_render_entrypoints.py
+├── _canonical_home → 000 🤖 Aster
+├── AGENTS.md
+├── ANTIGRAVITY.md
+├── CLAUDE.md
+├── entrypoints.json
+├── GEMINI.md
+├── HERMES.md
+└── README.md
+</code></pre>
+<h2 id="the-floors-describe-the-job">🧭 The floors describe the job</h2>
+<p>The numbered floors give a person a dependable route through the workspace. They also give the agent explicit places to find context, do work and leave a result.</p>
+<table>
+<thead>
+<tr>
+<th>Floor</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>00 🛡 Governance/</code></td>
+<td>Local laws, rules and shared conduct references</td>
+</tr>
+<tr>
+<td><code>000 🤖 Aster/</code></td>
+<td>Identity, orientation, learning, continuity and working guidance</td>
+</tr>
+<tr>
+<td><code>01 🖥️ Jurisdiction Overview/</code></td>
+<td>A readable front door: what this agent owns and where to look</td>
+</tr>
+<tr>
+<td><code>02 🎯 Strategy &amp; North Star/</code></td>
+<td>Direction, priorities and the reasoning behind the work</td>
+</tr>
+<tr>
+<td><code>03 🕸️ Orchestration &amp; Dispatch/</code></td>
+<td>Coordination, specialist handoffs and dispatch tooling</td>
+</tr>
+<tr>
+<td><code>04 ⭐ Constellation Health/</code></td>
+<td>The condition of the agent network and work that improves it</td>
+</tr>
+<tr>
+<td><code>05 🛰️ Arcturion Group &amp; Brand/</code></td>
+<td>The organization’s presentation and brand work</td>
+</tr>
+<tr>
+<td><code>06 🧬 Prong Coherence/</code></td>
+<td>How ATLAS, agent workspaces, shared HQ and runtime fit together</td>
+</tr>
+<tr>
+<td><code>07 🚀 Growth &amp; Revenue/</code></td>
+<td>Growth work, opportunities and business experiments</td>
+</tr>
+<tr>
+<td><code>09_Linked_Surfaces/</code></td>
+<td>Navigation to shared resources owned elsewhere</td>
+</tr>
+<tr>
+<td><code>77 🛠 Back Office/</code></td>
+<td>Templates, prompts and internal scripts</td>
+</tr>
+<tr>
+<td><code>88 📦 Deliverables/</code></td>
+<td>Outputs and supporting records prepared for a handoff</td>
+</tr>
+<tr>
+<td><code>99 🗄️ Archive/</code></td>
+<td>Work leaving active use</td>
+</tr>
+</tbody></table>
+<p>These are the responsibilities of an orchestration role. An engineer or researcher would have different domain names. The pattern worth carrying forward is a clear remit for each floor, a recognizable inner workspace, and visible places for active work and its results.</p>
+<h2 id="the-inner-workspace-who-where-what-next">🤖 The inner workspace: who, where, what next</h2>
+<h3 id="boot-gives-the-agent-its-bearings">Boot gives the agent its bearings</h3>
+<p>The entry point is <a href="page-7a6123bad9e36b76.html">Boot/🏠 home.md</a>. The operating pages around it answer different questions:</p>
+<table>
+<thead>
+<tr>
+<th>File or shelf</th>
+<th>The question it answers</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>soul.md</code></td>
+<td>Who is this agent, and what are its role and boundaries?</td>
+</tr>
+<tr>
+<td><code>voice.md</code></td>
+<td>How should it communicate?</td>
+</tr>
+<tr>
+<td><code>Founder_core.md</code> and <code>Founder.md</code></td>
+<td>Whom does it serve, and what is the working relationship?</td>
+</tr>
+<tr>
+<td><code>Arcturion Code.md</code></td>
+<td>Where is the shared conduct reference?</td>
+</tr>
+<tr>
+<td><code>Map.md</code></td>
+<td>Where does the agent’s work belong?</td>
+</tr>
+<tr>
+<td><code>Duties.md</code></td>
+<td>What responsibilities continue beyond a single task?</td>
+</tr>
+<tr>
+<td><code>Objectives.md</code></td>
+<td>What outcomes should guide its work?</td>
+</tr>
+<tr>
+<td><code>Queue.md</code></td>
+<td>What is currently being worked on, and what comes next?</td>
+</tr>
+<tr>
+<td><code>Interagent Context.md</code></td>
+<td>What information makes a specialist handoff useful?</td>
+</tr>
+<tr>
+<td><code>operating_intelligence.md</code></td>
+<td>What working guidance is relevant to a reasoning-heavy task?</td>
+</tr>
+<tr>
+<td><code>context/</code></td>
+<td>Where can selected task context be kept?</td>
+</tr>
+</tbody></table>
+<p>A queue and a session record have different jobs: the queue points forward to active work; a session record preserves enough history to continue. Duties describe an ongoing remit; objectives describe the outcomes being pursued. Giving those ideas separate homes makes the workspace easier to inspect and maintain.</p>
+<p>The operating pages are available for navigation and task selection. Their presence in Boot does <strong>not</strong> mean they are all loaded at every start. The documented adaptive design protects the identity kernel and selects the other material when the task calls for it.</p>
+<h3 id="the-rest-of-the-core-supports-the-work">The rest of the core supports the work</h3>
+<table>
+<thead>
+<tr>
+<th>Shelf</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Identity/</code></td>
+<td>A place for identity-related reference or development; canonical soul and voice remain in Boot</td>
+</tr>
+<tr>
+<td><code>Inbox/</code></td>
+<td>Incoming requests and information awaiting triage</td>
+</tr>
+<tr>
+<td><code>Skills/</code></td>
+<td>Instructions for performing a kind of work</td>
+</tr>
+<tr>
+<td><code>Tools/</code></td>
+<td>Guidance for using particular capabilities</td>
+</tr>
+<tr>
+<td><code>Heartbeats &amp; Automations/</code></td>
+<td>Descriptions and operating instructions for recurring routines</td>
+</tr>
+<tr>
+<td><code>dashboard/</code></td>
+<td>A place for a readable working overview</td>
+</tr>
+<tr>
+<td><code>Photo/</code></td>
+<td>Visual identity material</td>
+</tr>
+</tbody></table>
+<p>These are recognizable locations from the modern source layout. Empty shelves reserve an address; they do not install a dashboard, connect a service or start a schedule.</p>
+<h2 id="knowledge-and-memory-serve-different-jobs">📚 Knowledge and Memory serve different jobs</h2>
+<p><strong>Knowledge holds reusable understanding. Memory preserves the history and relationships that give ongoing work its context.</strong> Both persist outside a conversation; neither is the model’s temporary context window.</p>
+<table>
+<thead>
+<tr>
+<th>📚 Knowledge</th>
+<th>🗂️ Memory</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Apply reusable understanding to the next task</td>
+<td>Continue with an accurate record of what happened</td>
+</tr>
+<tr>
+<td>Methods, standards, patterns, lessons and references</td>
+<td>Decisions, sessions, preferences, people and source pointers</td>
+</tr>
+<tr>
+<td>“How to review a repository before publication”</td>
+<td>“This release was approved with these limits and this evidence”</td>
+</tr>
+<tr>
+<td>Improve the next piece of work</td>
+<td>Preserve the history behind the current one</td>
+</tr>
+</tbody></table>
+<h3 id="the-knowledge-shelves">The Knowledge shelves</h3>
+<table>
+<thead>
+<tr>
+<th>Shelf</th>
+<th>What belongs here</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Foundations/</code></td>
+<td>The concepts and background the agent’s craft rests on</td>
+</tr>
+<tr>
+<td><code>Founder/</code></td>
+<td>Curated working knowledge about serving the person the agent supports, with appropriate privacy and authority</td>
+</tr>
+<tr>
+<td><code>Lessons/</code></td>
+<td>Specific learning distilled from experience, including its limits</td>
+</tr>
+<tr>
+<td><code>Methods/</code></td>
+<td>Repeatable ways to perform a task</td>
+</tr>
+<tr>
+<td><code>Patterns/</code></td>
+<td>Useful arrangements or approaches that recur across tasks</td>
+</tr>
+<tr>
+<td><code>Sources/</code></td>
+<td>References and provenance supporting the agent’s understanding</td>
+</tr>
+<tr>
+<td><code>Standards/</code></td>
+<td>The criteria used to judge the quality of work</td>
+</tr>
+</tbody></table>
+<p>A method can be revised when better evidence arrives. A lesson should preserve the circumstances that limit where it applies. Placement in Knowledge does not make a statement universally true or grant it authority over current instructions.</p>
+<h3 id="the-memory-shelves">The Memory shelves</h3>
+<table>
+<thead>
+<tr>
+<th>Shelf</th>
+<th>What belongs here</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Decisions/</code></td>
+<td>What was decided, by whom, why, with what scope and supporting evidence</td>
+</tr>
+<tr>
+<td><code>People/</code></td>
+<td>Relevant relationship context, limited to information appropriate to retain</td>
+</tr>
+<tr>
+<td><code>Pointers/</code></td>
+<td>Where a source or artifact lives, so the agent can return to the original</td>
+</tr>
+<tr>
+<td><code>Preferences/</code></td>
+<td>Recorded choices and corrections, including when they apply</td>
+</tr>
+<tr>
+<td><code>Sessions/</code></td>
+<td>Continuity records: the goal, progress, open work, artifacts and verification</td>
+</tr>
+</tbody></table>
+<p>The same event can contribute to both shelves. In an invented release example, Memory records the approved version and the checks that passed. Knowledge holds a reusable release-review method learned from that work. The method can link back to its evidence without copying the entire session into a second home.</p>
+<p><code>Knowledge/Founder</code> and <code>Memory/Preferences</code> therefore have different emphases: the first organizes useful understanding; the second preserves specific recorded choices and corrections. Neither replaces a current instruction or permission check.</p>
+<p>In the documented private design, the Brain retrieves relevant context and points back to its sources. An agent asks a focused question and reads the material needed for the task; it does not bulk-load Knowledge or Memory at boot. This sample contains empty shelves and does not include that retrieval service.</p>
+<h2 id="work-lives-directly-on-its-domain-floor">🛠️ Work lives directly on its domain floor</h2>
+<p>Each domain has <code>Backlog/</code>, <code>Projects/</code>, <code>Reference/</code>, <code>Runbooks/</code> and <code>Systems/</code> directly beneath it. Projects are divided into <code>Active/</code>, <code>Completed/</code> and <code>Superseded/</code>. The orchestration floor also has a <code>Tools/</code> shelf for its domain-specific tooling.</p>
+<table>
+<thead>
+<tr>
+<th>Shelf</th>
+<th>What belongs there</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Backlog/</code></td>
+<td>Work to consider or prioritize</td>
+</tr>
+<tr>
+<td><code>Projects/Active/</code></td>
+<td>Projects being worked on</td>
+</tr>
+<tr>
+<td><code>Projects/Completed/</code></td>
+<td>Completed project records</td>
+</tr>
+<tr>
+<td><code>Projects/Superseded/</code></td>
+<td>Projects or approaches replaced by later work</td>
+</tr>
+<tr>
+<td><code>Reference/</code></td>
+<td>Material supporting that domain</td>
+</tr>
+<tr>
+<td><code>Runbooks/</code></td>
+<td>Instructions for repeatable operations</td>
+</tr>
+<tr>
+<td><code>Systems/</code></td>
+<td>Descriptions of the systems the domain relies on or maintains</td>
+</tr>
+</tbody></table>
+<p>This matches the inspected modern domain organization. A person can move from strategy to orchestration and recognize the same working shelves. An agent can move from a goal to an active project or a runbook through named locations.</p>
+<p>The domain reference shelf supports a subject; the inner Knowledge shelves organize the agent’s reusable learning. Give a document a clear owning home and link to it where useful, so revisions do not leave competing copies behind.</p>
+<h2 id="follow-a-piece-of-work">🔄 Follow a piece of work</h2>
+<p>Imagine a request to prepare a public field guide for a fictional project.</p>
+<ol>
+<li><strong>Receive it.</strong> The request enters the working conversation or Inbox. The agent identifies the goal, scope and permissions.</li>
+<li><strong>Get oriented.</strong> The manifest establishes the role. The relevant map, duties, objectives and current queue clarify ownership and the next action.</li>
+<li><strong>Retrieve context.</strong> The agent asks the Brain for relevant material and follows source pointers. It selects the applicable domain guidance, skills and tools.</li>
+<li><strong>Do the work.</strong> A coordination task belongs on the orchestration floor; its project material has a home in <code>Projects/Active/</code>. A handoff carries the task, evidence, allowed scope and next action.</li>
+<li><strong>Prepare the result.</strong> Work for review goes to Deliverables, with a clear account of what was checked and what remains uncertain.</li>
+<li><strong>Preserve continuity.</strong> Memory records the decisions and continuation state. Reusable learning can be distilled into Knowledge. Finished or replaced project records move to the appropriate lifecycle shelf.</li>
+</ol>
+<p>That is a working pattern for people and agents to follow. The folders themselves do not automate those moves.</p>
+<h2 id="back-office-deliverables-and-archive">⚙️ Back office, deliverables and archive</h2>
+<p><strong>Back Office</strong> keeps <code>_templates/</code>, <code>prompts/</code> and <code>scripts/</code> together. These are the reusable materials behind the work.</p>
+<p><strong>Deliverables</strong> provides places for <code>Automation-Outputs/</code>, <code>Logs/</code>, <code>Outbox/</code>, <code>Scripts/</code> and <code>State/</code>. These are neutral output categories retained for this public adaptation; actual private deliverable and project names are omitted. An Outbox deposit stages a handoff. It does not send anything, establish approval or prove publication.</p>
+<p><strong>Archive</strong> retains <code>Sunsetting/</code> and <code>Safe_to_delete/</code> as example lifecycle categories. The latter’s name alone grants no permission to delete. These example categories do not reproduce the real workspace’s private archive contents.</p>
+<h2 id="one-reference-several-routes">🔗 One reference, several routes</h2>
+<p>The four symbolic links keep navigation connected without making duplicate copies:</p>
+<table>
+<thead>
+<tr>
+<th>Link</th>
+<th>Destination inside this sample</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>_canonical_home</code></td>
+<td><code>000 🤖 Aster/</code></td>
+</tr>
+<tr>
+<td><code>000 🤖 Aster/09_Linked_Surfaces</code></td>
+<td>The root <code>09_Linked_Surfaces/</code></td>
+</tr>
+<tr>
+<td><code>000 🤖 Aster/Boot/Founder_core.md</code></td>
+<td><code>00 🛡 Governance/Example references/Founder_core.md</code></td>
+</tr>
+<tr>
+<td><code>000 🤖 Aster/Boot/Arcturion Code.md</code></td>
+<td><code>00 🛡 Governance/Example references/Arcturion Code.md</code></td>
+</tr>
+</tbody></table>
+<p>The shared-reference text is fictional and all destinations stay inside this example. No real workspace’s absolute link targets were copied.</p>
+<p>Knowledge also includes <code>CONTEXT_HOME_MAP.md</code> and <code>LINK_MANIFEST.md</code>, two navigation-file types observed in the source workspace. Their contents here are newly written, local explanatory notes.</p>
+<h2 id="a-bounded-boot-then-the-context-the-task-needs">🚀 A bounded boot, then the context the task needs</h2>
+<p>The five root instruction files—<code>AGENTS.md</code>, <code>ANTIGRAVITY.md</code>, <code>CLAUDE.md</code>, <code>GEMINI.md</code> and <code>HERMES.md</code>—point to the same manifest. Their first lines identify the harness; the remaining bytes match. Which file a particular host reads depends on its configuration.</p>
+<p>In the inspected private adaptive design, the protected kernel preserves identity, a shared operating card and a small routing block exactly. Source-defined ceilings allow <strong>10,000 estimated tokens for identity</strong> and <strong>14,000 for the complete kernel</strong>: identity plus a 3,500-token card and a 500-token routing block.</p>
+<p>That fits within the 15k boot design target. Task context is selected separately. These figures describe source-defined limits, not a measured live session or a provider tokenizer count; provider system prompts and tool definitions are outside that ceiling.</p>
+<p>The public example depicts the design. It supplies no private Brain, controller, automatic context injection, compaction or cross-host enforcement.</p>
+<h2 id="check-and-adapt-it">🧪 Check and adapt it</h2>
+<p>The entry files are generated from <code>entrypoints.json</code> by <code>tools/render_entrypoints.py</code>. From <code>sample-agent/</code>, check for drift:</p>
+<pre><code class="language-sh">python3 tools/render_entrypoints.py --root . --check
+</code></pre>
+<p>After intentionally changing the local manifest, regenerate and review the entry files:</p>
+<pre><code class="language-sh">python3 tools/render_entrypoints.py --root . --write
+</code></pre>
+<p>From the repository root, check the structure, local links, relative symbolic links and generated pointers:</p>
+<pre><code class="language-sh">python3 scripts/check_architecture.py
+</code></pre>
+<p>When adapting this workspace, name the agent’s actual remit and domain floors, then write its own identity, duties and working guidance. Preserve a clear boundary between prepared work and an authorized external action. Review existing identity, Knowledge and Memory separately before sharing them.</p>
+<p>This is a complete public example of one modern orchestration layout. It is not an export of a private agent or a claim that every specialist uses identical folders.</p>
+<section class="document-directory"><h2>Example document directory</h2><p>Browse the sample’s reference pages and entry pointers.</p><ul><li><a href="page-980bcb18f1687410.html">Shared code reference</a></li><li><a href="page-a377c6f50e57b511.html">Relationship reference</a></li><li><a href="page-80d625fd7b163a7e.html">Inbox guide</a></li><li><a href="page-ca144fdb8a0bcbed.html">Knowledge home map</a></li><li><a href="page-693acbce808e8a69.html">Knowledge link manifest</a></li><li><a href="page-cf5d7920b9550d73.html">Skills guide</a></li><li><a href="page-bba9f239600ed7eb.html">Tools guide</a></li><li><a href="page-0ec8682eb4d105c3.html">AGENTS entry pointer</a></li><li><a href="page-bc586b8b9f673022.html">ANTIGRAVITY entry pointer</a></li><li><a href="page-e94c4eddbf192290.html">CLAUDE entry pointer</a></li><li><a href="page-93d023102e40c65f.html">GEMINI entry pointer</a></li><li><a href="page-d7b217af8de82ed5.html">HERMES entry pointer</a></li></ul></section></article><footer>Constellation architecture · Open documentation</footer></main></div></body></html>

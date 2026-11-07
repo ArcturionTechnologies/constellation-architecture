@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#080809"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Contributing · Constellation architecture</title><link rel="stylesheet" href="style.css"></head><body><header><div class="brand"><span class="mark">A</span><div><strong>Constellation architecture</strong><small>Documentation</small></div></div></header><div class="layout"><aside><div class="side-title">EXPLORE</div><nav aria-label="Documentation"><a href="index.html">Overview</a><a href="system-map.html">System map</a><a href="atlas.html">ATLAS</a><a href="brain.html">Brain</a><a href="boot.html">Boot</a><a href="sample-agent.html">Sample agent</a><a class="active" aria-current="page" href="contributing.html">Contributing</a></nav></aside><main><article class="markdown-body"><h1 id="contributing">Contributing</h1>
+<p>A good contribution makes the architecture easier to inspect, understand or adapt.</p>
+<h2 id="useful-places-to-start">Useful places to start</h2>
+<ul>
+<li>Report a broken link or unclear explanation with the exact file and section.</li>
+<li>Suggest a better folder or boot convention with a small fictional example and its tradeoff.</li>
+<li>Add a reproducible case for the sample pointer generator or read-only architecture checker.</li>
+<li>Explain a host-specific adaptation and clearly separate what you configured from what you tested.</li>
+</ul>
+<p>Use invented data. Remove private paths, identities, records, account settings and credentials from examples, logs and screenshots. Do not attach a real memory archive or a production graph. If a report contains a secret, do not post it in a public issue.</p>
+<h2 id="check-a-change">Check a change</h2>
+<p>Use Python 3.11 or newer. From the repository root:</p>
+<pre><code class="language-sh">python3 scripts/check_architecture.py
+python3 -m unittest discover -s sample-agent/tools -p 'test_*.py'
+python3 -m unittest discover -s scripts -p 'test_*.py'
+</code></pre>
+<p>The checker is read-only. Generator write-mode tests use disposable synthetic workspaces. These checks do not run the private Brain, install an agent, connect accounts or certify policy enforcement.</p>
+<p>Keep changes focused and describe the problem, resulting behavior and checks. Documentation and diagrams should distinguish included code, documented private architecture and proposed work. Do not add automatic boot hooks, background services or account actions to this sample.</p>
+<p>For a defect in a linked public tool, use that tool’s own repository and instructions. Follow <a href="https://github.com/ArcturionTechnologies">Arcturion Technologies</a> for the public work; stars, thoughtful issues and reproducible improvements help others find and assess it.</p>
+</article><footer>Constellation architecture · Open documentation</footer></main></div></body></html>
