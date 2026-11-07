@@ -1,4 +1,4 @@
-# Example agent boot manifest
+# Aster example boot manifest
 
 <!-- adaptive-context-routing:v2 -->
 ## Protected kernel and task context
@@ -17,3 +17,7 @@ Use invented examples and protect private information. Get explicit authorizatio
 ## Navigation
 
 `Knowledge/` and `Memory/` are separate shelves; their folder names are examples, not permission to duplicate or disclose private content. `Heartbeats & Automations/`, `Inbox/`, `Skills/` and `Tools/` are illustrative locations. Domain floors vary by specialist. The five root pointers are generated from the local neutral manifest; they do not register a host or change live settings.
+
+## Fictional operating pages
+
+[Map](Map.md) · [Duties](Duties.md) · [Objectives](Objectives.md) · [Queue](Queue.md) · [Relationship guide](Founder.md) · [Handoffs](Interagent%20Context.md) · [Operating intelligence](operating_intelligence.md). These are static templates; they activate no services.

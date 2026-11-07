@@ -9,12 +9,14 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 SAMPLE = ROOT / 'sample-agent'
-CORE = SAMPLE / '000 🤖 Agent Name'
-ROOT_FOLDERS = ('00 🛡 Governance', '01 🖥️ Jurisdiction Overview', '02 ⭐ Domain 1',
-                '03 ⭐ Domain 2', '04 ⭐ Domain 3', '05 ⭐ Domain 4',
-                '06 ⭐ Domain 5', '07 ⭐ Domain 6', '09_Linked_Surfaces',
-                '77 🛠 Back Office', '88 📦 Deliverables', '99 🗄️ Archive')
-INNER = ('Boot/context', 'Heartbeats & Automations', 'Inbox', 'Knowledge', 'Memory', 'Photo', 'Skills', 'Tools')
+CORE = SAMPLE / '000 🤖 Aster'
+DOMAIN_FLOORS = ('02 🎯 Strategy & North Star', '03 🕸️ Orchestration & Dispatch',
+                 '04 ⭐ Constellation Health', '05 🛰️ Arcturion Group & Brand',
+                 '06 🧬 Prong Coherence', '07 🚀 Growth & Revenue')
+ROOT_FOLDERS = ('00 🛡 Governance', '01 🖥️ Jurisdiction Overview', *DOMAIN_FLOORS,
+                '09_Linked_Surfaces', '77 🛠 Back Office', '88 📦 Deliverables', '99 🗄️ Archive')
+INNER = ('Boot/context', 'Heartbeats & Automations', 'Inbox', 'Knowledge', 'Memory', 'Photo', 'Skills', 'Tools', 'Identity', 'dashboard')
+DOMAIN_SHELVES = ('Backlog', 'Projects/Active', 'Projects/Completed', 'Projects/Superseded', 'Reference', 'Runbooks', 'Systems')
 KNOWLEDGE = ('Foundations', 'Founder', 'Lessons', 'Methods', 'Patterns', 'Sources', 'Standards')
 MEMORY = ('Decisions', 'People', 'Pointers', 'Preferences', 'Sessions')
 
@@ -23,6 +25,10 @@ def check():
     if not SAMPLE.is_dir() or SAMPLE.is_symlink(): raise ValueError('sample-agent directory missing or symlinked')
     for name in ROOT_FOLDERS:
         if not (SAMPLE / name).is_dir(): raise ValueError(f'missing example folder: {name}')
+    for floor in DOMAIN_FLOORS:
+        for shelf in DOMAIN_SHELVES:
+            if not (SAMPLE / floor / shelf).is_dir(): raise ValueError(f'missing domain shelf: {floor}/{shelf}')
+    if not (SAMPLE / DOMAIN_FLOORS[1] / 'Tools').is_dir(): raise ValueError('missing orchestration tools shelf')
     for name in INNER:
         if not (CORE / name).is_dir(): raise ValueError(f'missing inner folder: {name}')
     for group, names in (('Knowledge', KNOWLEDGE), ('Memory', MEMORY)):

@@ -1,6 +1,6 @@
 {
   "schema": 1,
   "kind": "example-agent",
-  "agent": "Example Agent",
-  "boot": "000 🤖 Agent Name/Boot/🏠 home.md"
+  "agent": "Aster",
+  "boot": "000 🤖 Aster/Boot/🏠 home.md"
 }

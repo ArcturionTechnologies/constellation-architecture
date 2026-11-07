@@ -49,23 +49,25 @@ The **Brain** is not a fifth area. It connects the other four: it indexes select
 
 ## 🏠 One agent's workspace
 
-Agents in the private constellation share a common skeleton. The [sample agent](sample-agent/) reproduces it with invented content:
+The [sample agent](sample-agent/) is a fictional adaptation of the inspected ARCTURUS orchestration workspace, combining shared core shelves with role-specific floors and extensions:
 
 ```text
 sample-agent/
 ├── 00 🛡 Governance/              local rules and example shared references
-├── 000 🤖 Agent Name/             the agent's core
+├── 000 🤖 Aster/                  the agent's core
 │   ├── Boot/                      manifest, identity, voice, context
 │   ├── Knowledge/                 Foundations · Founder · Lessons · Methods
 │   │                              Patterns · Sources · Standards
 │   ├── Memory/                    Decisions · People · Pointers
 │   │                              Preferences · Sessions
+│   ├── Identity/ · dashboard/     role-specific structural shelves
 │   ├── Skills/ · Tools/           what it can do, and with what
 │   ├── Inbox/                     incoming work and intel
 │   ├── Heartbeats & Automations/  scheduled routines
 │   └── Photo/
 ├── 01 🖥️ Jurisdiction Overview/   the front door to its domain
-├── 02–07 ⭐ Domain 1–6/           domain floors, renamed per specialist
+├── 02–07                         strategy, orchestration, health, brand,
+│                              coherence and growth floors
 ├── 09_Linked_Surfaces/            links to shared surfaces (empty here)
 ├── 77 🛠 Back Office/             internal operations
 ├── 88 📦 Deliverables/            work prepared for human review
@@ -81,11 +83,11 @@ sample-agent/
 
 `01` is the front door. Across the inspected workspaces, floors `77`, `88` and `99` keep the same roles: internal operations, deliverables and retired material.
 
-**What changes per specialist.** Domain floors `02`–`07` are renamed to match each agent's responsibilities, and some specialists add more floors. Extra inner folders such as `Identity`, `Crew`, `dashboard`, `domains` or `logs` appear only where a role needs them. These are optional extensions, not requirements. The sample keeps only the shared core.
+**What changes per specialist.** Domain floors `02`–`07` are renamed to match each agent's responsibilities, and some specialists add more floors. Extra inner folders such as `Identity`, `Crew`, `dashboard`, `domains` or `logs` appear only where a role needs them. These are optional extensions, not requirements. Aster includes `Identity` and `dashboard` as role-specific examples.
 
 ## 📚 ATLAS: a place for the work
 
-ATLAS is the document workspace. It uses numbered subject areas, ordinary folders and readable documents, with links and indexes for moving between them. A document belongs where people can find it and keep it up to date. Personal areas stay private, so the public page shows only a few business and shared-system shelves. → [docs/atlas.md](docs/atlas.md)
+ATLAS is the document workspace. It uses numbered subject areas, ordinary folders and readable documents, with links and indexes for moving between them. A document belongs where people can find it and keep it up to date. The public tour maps its numbered areas with privacy-generalized labels and shows selected shared-system subtrees without private contents. → [docs/atlas.md](docs/atlas.md)
 
 ## 🧠 The Brain: anatomy and physiology
 
@@ -111,7 +113,7 @@ Everything else loads only when the task calls for it, and past context comes th
 ## 📦 What is in this repository
 
 **Included and runnable**
-- `sample-agent/`: a synthetic workspace with the full common skeleton, a fictional boot manifest and placeholder identity files.
+- `sample-agent/`: a fictional orchestration workspace adapted from an inspected modern layout, with a synthetic boot manifest and example identity files.
 - `sample-agent/tools/render_entrypoints.py`: a generator, limited to the sample, that writes the five harness entry pointers from one shared manifest. It comes with regression tests.
 - `scripts/check_architecture.py`: a read-only checker for folders, local links, symlinks and generated pointers.
 

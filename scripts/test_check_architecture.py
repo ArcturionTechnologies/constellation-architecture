@@ -32,8 +32,12 @@ class ArchitectureCheckerTests(unittest.TestCase):
         self.assertEqual((before.st_ino, before.st_mtime_ns), (after.st_ino, after.st_mtime_ns))
 
     def test_missing_folder_is_reported(self):
-        shutil.rmtree(self.root / 'sample-agent/000 🤖 Agent Name/Photo')
+        shutil.rmtree(self.root / 'sample-agent/000 🤖 Aster/Photo')
         self.assertIn('missing inner folder', self.run_checker(1).stderr)
+
+    def test_missing_domain_lifecycle_shelf_is_reported(self):
+        shutil.rmtree(self.root / 'sample-agent/03 🕸️ Orchestration & Dispatch/Projects/Active')
+        self.assertIn('missing domain shelf', self.run_checker(1).stderr)
 
     def test_external_symlink_and_broken_markdown_are_reported(self):
         outside = self.root / 'outside.txt'

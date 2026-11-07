@@ -90,4 +90,4 @@ The intended rehydration path preserves the recorded role, rules and open work a
 
 ## 🧪 What this repository includes
 
-The [sample boot manifest](../sample-agent/000%20%F0%9F%A4%96%20Agent%20Name/Boot/%F0%9F%8F%A0%20home.md) shows this design with fictional identity files and placeholder shared references. It does not include the controller, so the sample does not count tokens, inject context, compact sessions or enforce anything across harnesses. You can run two pieces: the pointer generator and the read-only checker. Both are described in the [README](../README.md).
+The [sample boot manifest](../sample-agent/000%20%F0%9F%A4%96%20Aster/Boot/%F0%9F%8F%A0%20home.md) shows this design with fictional identity files and placeholder shared references. It does not include the controller, so the sample does not count tokens, inject context, compact sessions or enforce anything across harnesses. You can run two pieces: the pointer generator and the read-only checker. Both are described in the [README](../README.md).
