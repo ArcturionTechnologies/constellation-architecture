@@ -85,6 +85,10 @@ sample-agent/
 
 **What changes per specialist.** Domain floors `02`–`07` are renamed to match each agent's responsibilities, and some specialists add more floors. Extra inner folders such as `Identity`, `Crew`, `dashboard`, `domains` or `logs` appear only where a role needs them. These are optional extensions, not requirements. Aster includes `Identity` and `dashboard` as role-specific examples.
 
+## 🗂 Folder architecture, workflows and surfaces
+
+A detailed map of the working system: the shared agent-folder template and its department floors, the four knowledge stores (the Brain, ATLAS, the company HQ and the runtime layer), the local-model stack, and the workflows and the surfaces they run on. → [docs/folder-architecture.md](docs/folder-architecture.md)
+
 ## 📚 ATLAS: a place for the work
 
 ATLAS is the document workspace. It uses numbered subject areas, ordinary folders and readable documents, with links and indexes for moving between them. A document belongs where people can find it and keep it up to date. The public tour maps its numbered areas with privacy-generalized labels and shows selected shared-system subtrees without private contents. → [docs/atlas.md](docs/atlas.md)
